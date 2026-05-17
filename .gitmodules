@@ -1,0 +1,3 @@
+[submodule "lifequest"]
+	path = lifequest
+	url = https://github.com/Nandnidee/lifequest.git
